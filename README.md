@@ -1,6 +1,6 @@
-# Licença Sharadox de Código Verificável · Sharadox Verifiable Source License
+# Licença de Código Verificável Sharadox · Sharadox Verifiable Source License
 
-Versão 0.2.0 · Version 0.2.0
+Versão 0.3.0 · Version 0.3.0
 
 A licença da Sharadox para código que pode ser lido e verificado, mas não livremente utilizado. Não é uma licença de código aberto: todos os direitos não expressamente concedidos estão reservados. É a licença dos repositórios das marcas Sharadox e Micael Pires.
 
@@ -27,7 +27,7 @@ O aviso, no `LICENSE.md` · The notice, in `LICENSE.md`:
 
 ```
 Direitos de autor © <ano> <titular>. Todos os direitos reservados.
-Código publicado ao abrigo da Licença Sharadox de Código Verificável, versão 0.2.0.
+Código publicado ao abrigo da Licença de Código Verificável Sharadox, versão 0.3.0.
 https://github.com/Sharadox/sharadox-verifiable-source-license
 ```
 

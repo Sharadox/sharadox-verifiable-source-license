@@ -4,7 +4,7 @@ The guide for any agent (or person) working in this repository. It is vendor-neu
 
 ## What it is for
 
-The Sharadox Verifiable Source License (Licença Sharadox de Código Verificável): code anyone may read and verify but not freely use, for the Sharadox and Micael Pires brand repositories. Portuguese is the original and binding text; English is a translation for convenience.
+The Sharadox Verifiable Source License (Licença de Código Verificável Sharadox): code anyone may read and verify but not freely use, for the Sharadox and Micael Pires brand repositories. Portuguese is the original and binding text; English is a translation for convenience.
 
 ## Layout
 
@@ -30,7 +30,7 @@ The workspace's `sharadox` program (`node ../sharadox-tool/source/command/entry/
 
 ## Rules
 
-Read the [workspace guide](https://github.com/Sharadox/sharadox-tool/blob/index/AGENTS.md) (`tool/AGENTS.md` in the workspace) first: its rules are never broken. The ones that matter most here:
+Read the [workspace guide](https://github.com/Sharadox/sharadox-tool/blob/index/AGENTS.md) (`../sharadox-tool/AGENTS.md` in the workspace) first: its rules are never broken. The ones that matter most here:
 
 - **Test first:** write the test, see it fail for the right reason, then write the code.
 - **Branch flow:** work on `<feature>.development` (from `origin/development`, after `sharadox fetch sharadox-verifiable-source-license`), then `sharadox ship`, `checks`, `merge` into `development`. Never push to `index` or `development`; work reaches `index` (production) only when the owner asks.
@@ -40,7 +40,7 @@ Read the [workspace guide](https://github.com/Sharadox/sharadox-tool/blob/index/
 - Portuguese is the original and binding text (`source/license/portuguese.md`); the English translation (`source/license/english.md`) must say the same, so change both together.
 - Any change to the text is a new version (`sharadox bump --minor`), written in the text, the README's notice and `CHANGELOG.md`; the tool's `source/license` (`LICENSES`) names the version every repository's notice uses.
 - Repositories copy the texts from here (`writeLicense` in the tool): `LICENSE.md` at the root is the only license file, a hub linking `source/license/portuguese.md` and `source/license/english.md`.
-- **License:** Sharadox Verifiable Source License (Licença Sharadox de Código Verificável), version 0.2.0. `LICENSE.md` is the only license file at the root; the texts are in `source/license/`. `package.json` says `"license": "SEE LICENSE IN LICENSE.md"`.
+- **License:** Sharadox Verifiable Source License (Licença de Código Verificável Sharadox), version 0.3.0. `LICENSE.md` is the only license file at the root; the texts are in `source/license/`. `package.json` says `"license": "SEE LICENSE IN LICENSE.md"`.
 
 ## Specialist agent
 
