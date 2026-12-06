@@ -1,10 +1,10 @@
 # sharadox-verifiable-source-license
 
-> The Sharadox Verifiable Source License (Licença Sharadox de Código Verificável): code anyone may read and verify but not freely use, for the Sharadox and Micael Pires brand repositories. Portuguese is the original and binding text; English is a translation for convenience.
+> The Sharadox Verifiable Source License (Licença de Código Verificável Sharadox): code anyone may read and verify but not freely use, for the Sharadox and Micael Pires brand repositories. Portuguese is the original and binding text; English is a translation for convenience.
 
 This file describes the repository itself, for language models and agents.
 
 - Repository: https://github.com/Sharadox/sharadox-verifiable-source-license (Sharadox organization; main branch `index`, work on `<feature>.development` → `development` → `index`)
 - Agents: AGENTS.md (purpose, layout, commands, rules, how its specialist agent works); the workspace guide is https://github.com/Sharadox/sharadox-tool/blob/index/AGENTS.md
 - Commands: pnpm install, pnpm verify
-- License: Sharadox Verifiable Source License (Licença Sharadox de Código Verificável) 0.2.0; LICENSE.md links the binding Portuguese text (source/license/portuguese.md) and the English translation (source/license/english.md)
+- License: Sharadox Verifiable Source License (Licença de Código Verificável Sharadox) 0.3.0; LICENSE.md links the binding Portuguese text (source/license/portuguese.md) and the English translation (source/license/english.md)
